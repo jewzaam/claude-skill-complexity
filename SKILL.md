@@ -31,7 +31,7 @@ Note that if this fails the skill will not execute.  So if you read this, it was
 
 ### 1. Review `make complexity`
 
-Review the xenon output from the "make complexity (auto-injected)" section. Each ERROR line is a violation. If there are no violations, tell the user and stop — there's nothing to do.
+Review the xenon output from the "make complexity (auto-injected)" section. Each ERROR line is a violation. If the output is a make error (missing target, xenon not installed) rather than xenon output, the check did not run: tell the user and stop. If xenon ran and reports no violations, tell the user and stop — there's nothing to do.
 
 Present violations sorted by grade (D first, then C), showing file, function name, and grade.
 
